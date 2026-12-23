@@ -8,7 +8,7 @@ On y construit un modèle du monde, on le fait avancer dans le temps, on teste d
 
 **Objectif : trouver les décisions qui rendent le plus grand nombre de personnes heureuses, sans sacrifier les minorités.**
 
-L'application ne prédit pas l'avenir. Elle montre des futurs **possibles**, avec leur degré d'incertitude et les hypothèses sur lesquelles ils reposent.
+L'application ne prédit pas l'avenir. Elle montre des futurs **possibles**, avec leur degré d'incertitude et les hypothèses sur lesquelles ils reposent. // non je veux qu'un seul futur possible, le futur le plus probable. Après j'aimerais que les utilisateur puissent chosir de voir qu'est ce qu'il se passerait si telle action ou événement se produirait
 
 ### La boucle d'utilisation
 
@@ -16,7 +16,7 @@ L'application ne prédit pas l'avenir. Elle montre des futurs **possibles**, ave
 2. **Contribuer** : ajouter des éléments, des liens et des preuves.
 3. **Évaluer** : une IA, le Génie, note chaque contribution.
 4. **Simuler** : avancer dans le temps avec le levier temporel.
-5. **Décider** : créer des scénarios et comparer leur effet sur le bonheur.
+5. **Décider** : créer des scénarios et comparer leur effet sur le bonheur. // ducoup ca dépend ce que tu veux dire, mais non.
 
 ---
 
@@ -25,7 +25,7 @@ L'application ne prédit pas l'avenir. Elle montre des futurs **possibles**, ave
 - Chaque **nœud** est un élément de la simulation.
 - Chaque **arc** est un lien entre deux éléments.
 
-Le graphe est **orienté** : « une usine pollue une rivière » ne signifie pas « la rivière pollue l'usine ». Une relation réciproque se représente par un arc à double sens.
+Le graphe est **orienté** : « une usine pollue une rivière » ne signifie pas « la rivière pollue l'usine ». Une relation réciproque se représente par un arc à double sens. // Je ne pense pas que cela soit une bonne chose d'orienté le graph car chaque lien possède différente relation et que c'est a ce niveau que l'on devrait choisir l'orientation.
 
 ### 2.1 Les éléments
 
@@ -55,14 +55,14 @@ Types fournis par défaut (tous pourraient aussi être créés à la main) :
 
 Un élément possède une ou plusieurs valeurs.
 
-| Famille | Type | Exemple |
-|---|---|---|
-| Simple | Texte | Programme d'un parti |
-| Simple | Nombre | Taux de chômage |
-| Composée | Liste | Membres d'une association |
-| Composée | Classement | Priorités d'un gouvernement |
+| Famille  | Type                  | Exemple                         |
+| -------- | --------------------- | ------------------------------- |
+| Simple   | Texte                 | Programme d'un parti            |
+| Simple   | Nombre                | Taux de chômage                 |
+| Composée | Liste                 | Membres d'une association       |
+| Composée | Classement            | Priorités d'un gouvernement     |
 | Composée | Classement avec score | Candidats et intentions de vote |
-| Composée | Proportion | Répartition d'un budget |
+| Composée | Proportion            | Répartition d'un budget         |
 
 ### 2.3 Les liens
 
@@ -90,12 +90,12 @@ Une preuve contient :
 
 Le Génie est un modèle de décision (par exemple GPT-6 Luna Decisions) qui note chaque preuve.
 
-| Critère | Question posée | S'applique à |
-|---|---|---|
-| Véracité | Est-ce vrai ? | Toutes les preuves |
-| Forme | Est-ce bien écrit et conforme aux normes ? | Valeurs textuelles |
-| Pertinence | Est-ce utile dans ce contexte ? | Contributions nouvelles* |
-| Originalité | Est-ce que cela apporte du neuf ? | Contributions nouvelles* |
+| Critère     | Question posée                             | S'applique à              |
+| ----------- | ------------------------------------------ | ------------------------- |
+| Véracité    | Est-ce vrai ?                              | Toutes les preuves        |
+| Forme       | Est-ce bien écrit et conforme aux normes ? | Valeurs textuelles        |
+| Pertinence  | Est-ce utile dans ce contexte ?            | Contributions nouvelles\* |
+| Originalité | Est-ce que cela apporte du neuf ?          | Contributions nouvelles\* |
 
 \* Valeurs d'un élément créé par un utilisateur, ou ajouts à une valeur composée d'un élément préexistant.
 
@@ -103,11 +103,11 @@ Chaque élément reçoit aussi une note globale de **véracité** et d'**origina
 
 Règles pour que le Génie reste digne de confiance :
 
-- il **justifie** chaque note en quelques phrases ;
+- il **justifie** chaque note en quelques phrases ; // cela peut etre bien mais ducoup, il ne faudrait pas mettre un modèle de décision, car de telle modèle ne peuve pas écrire.
 - il indique son **niveau de certitude** et peut répondre « je ne sais pas » ;
 - ses notes sont **contestables** par les utilisateurs ;
-- sa véracité s'appuie sur les **sources**, pas sur sa seule mémoire ;
-- le modèle utilisé doit pouvoir être **remplacé** sans refaire l'application.
+- sa véracité s'appuie sur les **sources**, pas sur sa seule mémoire ; // meme remarque que au dssus
+- le modèle utilisé doit pouvoir être **remplacé** sans refaire l'application. // oui, c'est important
 
 ### 3.2 De plusieurs preuves à une seule valeur
 
@@ -133,13 +133,15 @@ Pour créer une courbe sans écrire de formule, l'utilisateur **place des points
 
 Un **scénario** est une branche du futur : « et si cette loi passait ? ». On le crée à partir d'une date, on y ajoute des actions ou des événements, puis on le compare au scénario de référence. C'est le cœur de l'aide à la décision.
 
+// comme je l'ai déja dit, je ne verrai pas mon application comme cela
+
 ---
 
 ## 5. Les personnages et leur bonheur
 
 ### 5.1 Objectifs
 
-Chaque personnage possède un ou plusieurs objectifs. Chacun a une importance, et **le total des importances vaut 100**. Chaque objectif se mesure à partir de valeurs du graphe et a un taux d'accomplissement entre 0 et 1.
+Chaque personnage possède un ou plusieurs objectifs. Chacun a une importance, et **le total des importances vaut 100**. Chaque objectif se mesure à partir de valeurs du graphe (non pas que les utilisateur pourrait avoir le droit de débattre se chiffre comme les autre valeur en montionnant certaine chose qui ne sont pas dans le graph) et a un taux d'accomplissement entre 0 et 1.
 
 **Bonheur d'un personnage** (sur 100) = somme des (importance × accomplissement).
 
@@ -203,18 +205,18 @@ En haut à gauche, un bouton **+** permet de créer n'importe quel élément ou 
 
 ### 7.2 Voyager dans le temps
 
-À droite, un grand **levier temporel**, inspiré des commandes d'une machine à voyager dans le temps (comme dans *Doctor Who*). Le déplacer fait évoluer le graphe en direct. Un bouton lecture anime le temps.
+À droite, un grand **levier temporel**, inspiré des commandes d'une machine à voyager dans le temps (comme dans _Doctor Who_). Le déplacer fait évoluer le graphe en direct. Un bouton lecture anime le temps.
 
 ### 7.3 Lire le graphe d'un coup d'œil
 
-| Information | Représentation |
-|---|---|
-| Famille de l'élément | Forme géométrique |
-| Impact | Couleur, du pâle au vif |
-| Importance de l'effectif ou de la force | Taille |
-| Véracité faible | Contour en pointillés |
-| Sens et intensité d'un lien | Flèche et épaisseur |
-| Effet positif ou négatif | Signe + ou − sur la flèche |
+| Information                             | Représentation             |
+| --------------------------------------- | -------------------------- | --------------------------------------------------------------------- |
+| Famille de l'élément                    | Forme géométrique          |
+| Impact                                  | Couleur, du pâle au vif    |
+| Importance de l'effectif ou de la force | Taille                     |
+| Véracité faible                         | Contour en pointillés      |
+| Sens et intensité d'un lien             | Flèche et épaisseur        |
+| Effet positif ou négatif                | Signe + ou − sur la flèche | (je pense que mettre des couleur comme pour l'impact est plus simple) |
 
 La couleur n'est jamais le seul indice, pour rester lisible par les personnes daltoniennes.
 
@@ -245,12 +247,14 @@ Commencer petit, sur un seul sujet (par exemple le logement dans une ville).
 5. **Les scénarios** : comparer deux futurs.
 6. **Ensuite** : pouvoirs, actions, élections, types personnalisés, valeurs composées, travail à plusieurs.
 
+(j'aimerais que tu fasse tout d'un coup, car je sais que tu on est largement capable)
+
 ---
 
 ## 10. Questions à trancher
 
-- Qui est le premier public visé : élus, associations, entreprises ou grand public ?
-- Est-ce d'abord un outil sérieux ou un jeu ? Y a-t-il des rôles, des défis, des scores ?
-- Le monde est-il commun à tous, ou chacun a-t-il le sien ?
-- La simulation avance-t-elle par jour, par mois ou par année ?
-- Qui peut contester une note du Génie, et qui tranche ?
+- Qui est le premier public visé : élus, associations, entreprises ou grand public ? un peut tout le monde, je vois cela comme un jux sérieux
+- Est-ce d'abord un outil sérieux ou un jeu ? Y a-t-il des rôles, des défis, des scores ? ducoup un jeux sérieux. Le but d'un point de vue individuel et de maximiser la satisfaction d'un personnage, et d'un point de vue collectif d'améliorer le bonheur dans le monde.
+- Le monde est-il commun à tous, ou chacun a-t-il le sien ? commun a tous, pour l'instant
+- La simulation avance-t-elle par jour, par mois ou par année ? Son évolution est continue en peut la faire évoluer a l'aide d'un slider, aussi je ne l'ai pas mis mais cela pourrais etre utile de mettre une date en année, mois, jour, heure, minute pour que l'utilisateur puisse choisir plus précisement la date que a l'aide du slider
+- Qui peut contester une note du Génie, et qui tranche ? tous le monde peut contesté une preuve, aibsi que la note du génie. On appelle ca une sous preuve, chaque sous preuve est noté par le génie est en fonction de cette note la sous preuve influence la preuve aisi que la décision du génie.
