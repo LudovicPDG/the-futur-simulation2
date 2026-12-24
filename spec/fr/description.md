@@ -1,4 +1,4 @@
-(switch pour changer de langue)
+🇫🇷 Français | [🇬🇧 English](../en/description.md) | [🇩🇪 Deutsch](../de/beschreibung.md) | [🇪🇸 Español](../es/descripcion.md)
 
 # Description
 
@@ -16,7 +16,7 @@ Ce jeu repose sur une vision utilitariste du monde. Chaque joueur a pour objecti
 
 | Page | Contenu |
 |---|---|
-| [Description](description.md) | Présentation générale du projet (page actuelle) |
+| **Description** | Présentation générale du projet (page actuelle) |
 | [Fonctionnement](fonctionnement.md) | Fonctionnement de l'application |
 | [Interface](interface.md) | Présentation de l'interface |
 | [Opération](operation.md) | Utilisation et opérations |
