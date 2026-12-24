@@ -14,9 +14,8 @@ Ce jeu repose sur une vision utilitariste du monde. Chaque joueur a pour objecti
 
 ## Navigation
 
-| Page | Contenu |
-|---|---|
-| **Description** | Présentation générale du projet (page actuelle) |
-| [Fonctionnement](fonctionnement.md) | Fonctionnement de l'application |
-| [Interface](interface.md) | Présentation de l'interface |
-| [Opération](operation.md) | Utilisation et opérations |
+| Page                                | Contenu                                         |
+| ----------------------------------- | ----------------------------------------------- |
+| **Description**                     | Présentation générale du projet (page actuelle) |
+| [Fonctionnement](fonctionnement.md) | Fonctionnement de l'application                 |
+| [Interface](interface.md)           | Présentation de l'interface                     |

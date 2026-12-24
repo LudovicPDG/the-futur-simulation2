@@ -19,4 +19,3 @@ Dieses Spiel basiert auf einer utilitaristischen Weltsicht. Das Ziel jedes Spiel
 | **Beschreibung** | Allgemeine Vorstellung des Projekts (aktuelle Seite) |
 | [Funktionsweise](funktionsweise.md) | Funktionsweise der Anwendung |
 | [Oberfläche](oberflaeche.md) | Vorstellung der Benutzeroberfläche |
-| [Bedienung](bedienung.md) | Nutzung und Abläufe |

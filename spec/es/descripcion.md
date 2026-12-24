@@ -19,4 +19,3 @@ Este juego se basa en una visión utilitarista del mundo. Cada jugador tiene com
 | **Descripción** | Presentación general del proyecto (página actual) |
 | [Funcionamiento](funcionamiento.md) | Funcionamiento de la aplicación |
 | [Interfaz](interfaz.md) | Presentación de la interfaz |
-| [Operación](operacion.md) | Uso y operaciones |

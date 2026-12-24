@@ -19,4 +19,3 @@ This game is based on a utilitarian view of the world. Each player's objective i
 | **Description** | General presentation of the project (current page) |
 | [Functioning](functioning.md) | How the application works |
 | [Interface](interface.md) | Presentation of the interface |
-| [Operation](operation.md) | Usage and operations |
